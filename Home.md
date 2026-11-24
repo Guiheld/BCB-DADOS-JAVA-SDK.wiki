@@ -8,7 +8,7 @@ SDK Java para as APIs de **dados econômicos** do Banco Central do Brasil: séri
 - **API oficial do BCB:** https://dadosabertos.bcb.gov.br/
 
 ### Comece por aqui
-- [[Instalação e começo rápido|Instalacao-e-comeco-rapido]]
+- [[Instalação e começo rápido|Instalação-e-Começo-Rápido]]
 - Módulos: [[SGS]] · [[Câmbio / PTAX|Cambio-PTAX]] · [[Expectativas / Focus|Expectativas-Focus]]
 - [[Tratamento de erros|Tratamento-de-erros]] · [[Configuração|Configuracao]] · [[Comportamentos conhecidos da API|Comportamentos-conhecidos-da-API]]
 
