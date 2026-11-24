@@ -1,7 +1,7 @@
 ### BCB-DADOS-JAVA-SDK
 
 - [[Home]]
-- [[Instalação e começo rápido|Instalacao-e-comeco-rapido]]
+- [[Instalação e começo rápido|Instação-e-Começo-Rápido]]
 - **Módulos**
   - [[SGS — séries temporais|SGS]]
   - [[Câmbio / PTAX|Cambio-PTAX]]
